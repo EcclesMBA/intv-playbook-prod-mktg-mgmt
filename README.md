@@ -7,9 +7,7 @@
 
 ---
 
-## Live Link
-
-[Intv Playbook – Product Marketing Manager (vC)](https://coryjburk.github.io/intv-playbook-prod-mktg-mgmt/)
+## **▶ Live tool:** **[Intv Playbook – Product Marketing Manager (vC)](https://coryjburk.github.io/intv-playbook-prod-mktg-mgmt/)**
 
 ---
 
@@ -217,4 +215,7 @@ Open the question and look for the **Generate a full model answer** button under
 
 *Questions about the Playbook? Reach out to Eccles MBA Career Services — and good luck in your interviews.*
 
-*Part of the Eccles Career OS.*
+---
+
+_Developed by Cory Burk, Senior Manager, Program Management · Full-Time MBA Program · David Eccles School of Business.
+© 2026 University of Utah, David Eccles School of Business. All rights reserved._
