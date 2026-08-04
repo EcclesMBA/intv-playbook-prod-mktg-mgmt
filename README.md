@@ -1,5 +1,5 @@
 **Full-Time MBA Program · David Eccles School of Business**
-# Product Marketing Manager — Interview Playbook
+# Product Marketing Manager - Interview Playbook
 
 ### Student User Manual
 
@@ -7,7 +7,7 @@
 
 ---
 
-## **▶ Live tool:** **[Intv Playbook – Product Marketing Manager (vC)](https://coryjburk.github.io/intv-playbook-prod-mktg-mgmt/)**
+## **▶ Live tool:** **[Intv Playbook – Product Marketing Manager (vC)](https://ecclesmba.github.io/intv-playbook-prod-mktg-mgmt/)**
 
 ---
 
